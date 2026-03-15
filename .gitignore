@@ -1,0 +1,10 @@
+﻿.venv/
+venv/
+outputs/
+*.wav
+*.mp3
+__pycache__/
+*.pyc
+.env
+.DS_Store
+Thumbs.db
