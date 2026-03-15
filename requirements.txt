@@ -1,0 +1,23 @@
+# ── Core ML / NLP ─────────────────────────────────────────────────────────────
+transformers>=4.40.0          # HuggingFace pipeline for emotion classification
+torch>=2.2.0                  # PyTorch backend for transformers
+sentencepiece>=0.1.99         # tokeniser used by some HF models
+
+# ── Text-to-Speech ─────────────────────────────────────────────────────────────
+gTTS>=2.5.1                   # Google Text-to-Speech (online, no API key needed)
+
+# ── Audio Processing ───────────────────────────────────────────────────────────
+pydub>=0.25.1                 # audio manipulation (pitch, speed, volume)
+# pydub requires ffmpeg to be installed on the system:
+#   macOS  : brew install ffmpeg
+#   Ubuntu : sudo apt install ffmpeg
+#   Windows: https://ffmpeg.org/download.html  (add to PATH)
+
+# ── Web Framework ──────────────────────────────────────────────────────────────
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+
+# ── Optional: faster CPU inference ────────────────────────────────────────────
+# accelerate>=0.29.0          # uncomment for HuggingFace Accelerate support
+# optimum>=1.19.0             # uncomment for ONNX/OpenVINO optimisations
